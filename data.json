@@ -1,7 +1,7 @@
 {
   "slug": "uae-dubai-airports",
   "repo_dir": "",
-  "registry_count": 1563,
+  "registry_count": 2016,
   "org": {
     "id": "org:uae-dubai-airports",
     "name": "Dubai Airports",
@@ -1681,6 +1681,18 @@
           "title": "Airline Disruption Recovery AI",
           "summary": "AI systems for airline disruption recovery, optimizing crew, aircraft, and passenger logistics",
           "score": 0.738334
+        },
+        {
+          "tech_id": "tech:smart-ports-and-automated-terminals-4487a75d-e563-45e2-a613-8d7265f22049",
+          "title": "Smart Ports and Automated Terminals",
+          "summary": "AI-orchestrated automated terminals with AGVs, cranes, and predictive berth allocation",
+          "score": 0.723505
+        },
+        {
+          "tech_id": "tech:autonomous-inventory-scanning-drones-96e203d5-dd0b-4dc2-a5b2-64d0270195f8",
+          "title": "Autonomous Inventory Scanning Drones",
+          "summary": "Autonomous drones scan barcodes and RFID tags in warehouses for cycle counting",
+          "score": 0.71645
         }
       ]
     },
@@ -1830,22 +1842,22 @@
       "metric1": 9,
       "adjacent_neighbors": [
         {
-          "tech_id": "tech:physical-ai-650bab47-c489-4705-9a42-5709b8137006",
-          "title": "Physical AI",
-          "summary": "AI systems interacting with the physical world, integrating robotics and material science",
-          "score": 0.677797
-        },
-        {
-          "tech_id": "tech:quantum-optics-deb0864a-65b2-4516-a899-429727e3d98b",
-          "title": "Quantum Optics",
-          "summary": "Manipulating light's quantum properties for sensing, secure communication, and computing",
-          "score": 0.656061
-        },
-        {
           "tech_id": "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193",
           "title": "Information Operations & Cognitive Security Platforms",
           "summary": "Detects coordinated influence campaigns and designs counter-messaging strategies across media channels",
           "score": 0.710874
+        },
+        {
+          "tech_id": "tech:autonomous-threat-detection-7667681f-4aaa-4735-9e1d-28311880b31a",
+          "title": "Autonomous Threat Detection",
+          "summary": "AI analyzes sensor data for proactive threat identification and response across domains",
+          "score": 0.692652
+        },
+        {
+          "tech_id": "tech:emergency-response-civil-defense-33adc614-fa86-4950-8788-3c930dfbcbdc",
+          "title": "Emergency Response & Civil Defense",
+          "summary": "Robotics & AI for disaster prediction, survivor location, and hazardous zone operations",
+          "score": 0.672729
         }
       ]
     },
@@ -2072,7 +2084,7 @@
       ]
     },
     {
-      "tech_id": "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00",
+      "tech_id": "tech:quantum-compass-2b9ffe4d-21f5-455c-a3a0-c8f6dd499642",
       "relevance": "high",
       "discovery_hop": "adjacent_2hop",
       "org_context": "Persistent Middle East GPS jamming and spoofing along Persian Gulf approach corridors makes jam-proof quantum inertial navigation strategically critical for DXB and DWC reliability.",
@@ -2094,30 +2106,11 @@
         }
       ],
       "last_scanned_at": null,
-      "canonical_title": "Quantum Navigation",
-      "canonical_summary": "Self-contained positioning using quantum sensors or inertial systems, no GPS or external signals required",
-      "collection_label": null,
+      "canonical_title": "Quantum Compass",
+      "canonical_summary": "Quantum navigation systems offer GPS-free positioning using atomic sensors",
+      "collection_label": "Hardware",
       "metric1": 7,
-      "adjacent_neighbors": [
-        {
-          "tech_id": "tech:density-propulsion-e10fe324-f5b9-46a8-8d54-f026fe074bb3",
-          "title": "Density Propulsion",
-          "summary": "Propulsion via local spacetime density manipulation instead of conventional thrust",
-          "score": 0.693834
-        },
-        {
-          "tech_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
-          "title": "Sensor Arrays",
-          "summary": "Multi-domain detection systems operating across electromagnetic and non-EM sensing modalities",
-          "score": 0.683114
-        },
-        {
-          "tech_id": "tech:mass-reduction-c95fb3ef-9c1b-4c2b-a1bf-677a9d85b585",
-          "title": "Mass Reduction",
-          "summary": "Altering mass-inertia through high-energy EM fields to enable near-massless motion",
-          "score": 0.674492
-        }
-      ]
+      "adjacent_neighbors": []
     },
     {
       "tech_id": "tech:resilient-microgrids-98803174-7adf-41f2-a91d-d47e1837be2f",
@@ -2193,22 +2186,22 @@
       "metric1": 8,
       "adjacent_neighbors": [
         {
-          "tech_id": "tech:decentralized-identifiers-ab9a3ca0-87b6-4d53-974d-8c3a8cfd1260",
-          "title": "Decentralized Identifiers",
-          "summary": "User-controlled, cryptographically verifiable digital identities on distributed ledgers",
-          "score": 0.762691
-        },
-        {
           "tech_id": "tech:synthetic-identity-detection-0779ebc6-62b4-4502-8ed9-6273d2f98750",
           "title": "Synthetic Identity Detection",
           "summary": "AI systems detecting fraud from mixed real and fake personal data",
           "score": 0.727032
         },
         {
-          "tech_id": "tech:algorithmic-bias-detection-19ea0773-ec40-4d75-ae68-509790199806",
-          "title": "Algorithmic Bias Detection",
-          "summary": "Tools to identify and reduce unfairness in AI verification systems",
-          "score": 0.648608
+          "tech_id": "tech:digital-wallets-3322fcac-de2f-483c-b173-4308a712b541",
+          "title": "Digital Wallets",
+          "summary": "Software storing payment, crypto, and ID for contactless transactions and digital asset management",
+          "score": 0.76703
+        },
+        {
+          "tech_id": "tech:decentralized-identity-reputation-systems-f8f930bc-9c1f-4323-9e8e-f01d4e6737ac",
+          "title": "Decentralized Identity & Reputation Systems",
+          "summary": "Self-sovereign identity with verifiable credentials and cross-platform reputation tracking",
+          "score": 0.71286
         }
       ]
     },
@@ -2887,7 +2880,7 @@
       "summary": "EASA maintained conflict-zone advisories across Iran, Iraq, the Persian Gulf, Gulf of Oman, and Saudi Arabia until 31 January 2027 (and Syria/Yemen to April 2027), even as Kuwait reopened overflights at FL280+.",
       "observed_at": "2026-11-24",
       "tech_ids": [
-        "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00"
+        "tech:quantum-compass-2b9ffe4d-21f5-455c-a3a0-c8f6dd499642"
       ],
       "target_node_ids": [
         "ctx-airspace",
@@ -3315,7 +3308,7 @@
       "added_at": "2026-12-25T18:35:00Z"
     }
   ],
-  "built_at": "2026-12-26T13:16:03.307Z",
+  "built_at": "2026-12-27T14:18:35.231Z",
   "implications": [
     {
       "id": "imp-777x-gauge-gap",
@@ -3745,7 +3738,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:uae-dubai-airports",
-    "checked_at": "2026-12-26T13:16:03.226Z",
+    "checked_at": "2026-12-27T14:18:35.208Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -3762,8 +3755,8 @@
       {
         "kind": "stale_high_relevance_tech",
         "severity": "high",
-        "entity_id": "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00",
-        "message": "High-relevance technology 'tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00' has never been scanned for signals."
+        "entity_id": "tech:quantum-compass-2b9ffe4d-21f5-455c-a3a0-c8f6dd499642",
+        "message": "High-relevance technology 'tech:quantum-compass-2b9ffe4d-21f5-455c-a3a0-c8f6dd499642' has never been scanned for signals."
       },
       {
         "kind": "stale_high_relevance_tech",
@@ -3814,6 +3807,44 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Airports",
+  "compare_peers": [
+    {
+      "slug": "netherlands-schiphol",
+      "name": "Royal Schiphol Group",
+      "country": "Netherlands",
+      "href": "/compare/uae-dubai-airports/netherlands-schiphol",
+      "brief_href": "/compare/uae-dubai-airports/netherlands-schiphol/brief"
+    },
+    {
+      "slug": "germany-frankfurt",
+      "name": "Frankfurt Airport (Fraport AG)",
+      "country": "Germany",
+      "href": "/compare/uae-dubai-airports/germany-frankfurt",
+      "brief_href": "/compare/uae-dubai-airports/germany-frankfurt/brief"
+    },
+    {
+      "slug": "france-paris-cdg",
+      "name": "Paris-Charles de Gaulle Airport (Groupe ADP)",
+      "country": "France",
+      "href": "/compare/uae-dubai-airports/france-paris-cdg",
+      "brief_href": "/compare/uae-dubai-airports/france-paris-cdg/brief"
+    },
+    {
+      "slug": "singapore-changi",
+      "name": "Changi Airport Group",
+      "country": "Singapore",
+      "href": "/compare/uae-dubai-airports/singapore-changi",
+      "brief_href": "/compare/uae-dubai-airports/singapore-changi/brief"
+    },
+    {
+      "slug": "us-atlanta-atl",
+      "name": "Hartsfield-Jackson Atlanta International Airport (ATL)",
+      "country": "United States",
+      "href": "/compare/uae-dubai-airports/us-atlanta-atl",
+      "brief_href": "/compare/uae-dubai-airports/us-atlanta-atl/brief"
+    }
+  ],
   "research": {
     "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
       "level": 8,
@@ -3867,6 +3898,200 @@
             "url": "https://www.eurekalert.org/news-releases/485209",
             "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
           }
+        }
+      ]
+    },
+    "tech:smart-ports-and-automated-terminals-4487a75d-e563-45e2-a613-8d7265f22049": {
+      "level": 9,
+      "explainer": "smart-ports-and-automated-terminals",
+      "explainer_text": {
+        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
+        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+      },
+      "description": [
+        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
+        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
+        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1993",
+          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993",
+          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01-08",
+          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
+            "title": "China ranks first globally in number of intelligent ports"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The Race for Smart Ports",
+          "verdict": "persisted",
+          "about": {
+            "title": "The Race for Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
+        },
+        {
+          "year": 2024,
+          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
+        },
+        {
+          "year": 2025,
+          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+        }
+      ]
+    },
+    "tech:autonomous-inventory-scanning-drones-96e203d5-dd0b-4dc2-a5b2-64d0270195f8": {
+      "level": 9,
+      "explainer": "autonomous-inventory-scanning-drones",
+      "explainer_text": {
+        "headline": "A drone maps the warehouse, flies up to the shelves and reads what is stored there.",
+        "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
+      },
+      "description": [
+        "Autonomous inventory scanning drones automate warehouse cycle counting using aerial robotics equipped with cameras, RFID readers, and navigation sensors. They employ SLAM algorithms for mapping and localization, enabling them to access high shelving and systematically scan inventory. This addresses the inefficiency and inaccuracy of manual counting methods in high-throughput distribution centers.",
+        "The technology offers a shift from periodic batch counting to near-continuous verification, significantly improving inventory accuracy and reducing labor costs. It is particularly valuable for high-value goods, perishables, and regulatory compliance. Drones can also identify misplaced items or safety hazards, feeding data into warehouse management systems.",
+        "Early commercial deployments in large distribution centers show accuracy improvements from 95-97% to over 99% while reducing labor hours. Integration with AI for predictive analytics is an emerging evolution, positioning drones as key components in autonomous warehouse operations."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2013-03-15",
+          "event": "Azure Sky Group filed a patent for a drone with an RFID reader that sends tag data and location to an inventory management system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US8989922B2/en",
+            "title": "Modular drone and methods for use (US8989922B2)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013",
+          "event": "University of Nebraska-Lincoln presented a micro-aerial vehicle on an Ascending Technologies Pelican quadrotor. It maps the floor, plans its path and scans passive RFID tags for indoor inventorying, using only onboard sensing and processing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://digitalcommons.unl.edu/electricalengineeringfacpub/300",
+            "title": "Automated Indoor RFID Inventorying using a Self-Guided Micro-Aerial Vehicle"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-07",
+          "event": "Hardis Group began real-conditions tests of its Eyesee autonomous inventory drone prototype (built with Squadrone System) in FM Logistic's Satolas warehouse; FM Logistic's business teams were to test it from September 2016.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.eyesee-drone.com/inventory-taking-drone-hardis-group-launches-real-life-prototype-testing-phase/",
+            "title": "Inventory-taking drone: Hardis Group launches real-life prototype testing phase"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2026-06",
+          "event": "Several suppliers run autonomous inventory drones for named customers: Gather AI at Geodis, Verity at Scholl and DSV, Corvus Robotics at Dermalogica (52 scans a year). Maersk, UPS and IKEA deployments with Verity were reported in 2023 and 2024.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.techtarget.com/ai/feature/Autonomous-warehouse-drones-streamline-inventory-control",
+            "title": "Autonomous warehouse drones streamline inventory control"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "Deloitte predicts that in 2015, the active base of non-military drones costing $200 or more should exceed one million units for the first time.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2015-002"
+        },
+        {
+          "year": 2015,
+          "statement": "Drones",
+          "verdict": "recycled",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2016-059"
+        },
+        {
+          "year": 2020,
+          "statement": "Drones",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-182"
+        },
+        {
+          "year": 2021,
+          "statement": "Drones have seen unprecedented market growth and rapid adoption across various industries, thanks to lower costs, easier manufacturing, and their effectiveness in a wide range of use cases.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-369"
+        },
+        {
+          "year": 2022,
+          "statement": "The global drone market continues to see unprecedented rise, and is expected to grow from a $15 billion market in 2020 to more than $90 billion by 2030, bolstered by its wide-ranging applications in defense, public safety, agriculture, weather monitoring, and enterprises.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-364"
+        },
+        {
+          "year": 2023,
+          "statement": "Airborne and seaborne drones can monitor previously inaccessible areas to obtain data to feed into forecasting models.",
+          "verdict": "faded",
+          "about": {
+            "title": "Drones",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-666"
         }
       ]
     },
@@ -4821,103 +5046,6 @@
         }
       ]
     },
-    "tech:decentralized-identifiers-ab9a3ca0-87b6-4d53-974d-8c3a8cfd1260": {
-      "level": 8,
-      "explainer": "decentralized-identifiers",
-      "explainer_text": {
-        "headline": "The user controls the identifier, and a verifier checks it against a public key on a ledger.",
-        "caption": "Identity can be verified without an intermediary, which removes the central authority as a single point of failure."
-      },
-      "description": [
-        "Decentralized Identifiers (DIDs) are cryptographically generated strings that users control, unlike traditional identifiers reliant on central authorities. They leverage distributed ledger technology, where a DID document containing public keys and service endpoints is linked to each DID. This enables verifiable identity claims without intermediaries, empowering users with self-sovereign identity.",
-        "DIDs address vulnerabilities of centralized systems, such as single points of failure and data breaches, by providing portable and interoperable identity credentials. This allows selective data presentation across platforms without account fragmentation or loss of control. The technology facilitates secure, privacy-preserving identity verification essential for cross-border transactions and digital services.",
-        "Early implementations are evident in government digital identity programs and enterprise authentication. Pilot programs demonstrate viability for educational credentials and supply chain provenance. DIDs align with data sovereignty trends and privacy regulations, positioning them as foundational infrastructure for future digital interactions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2014",
-          "event": "Christopher Allen began experiments with decentralized identifiers in late 2014, proposing to tie X.509 certificates to Bitcoin addresses so no central authority is needed.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.blockchaincommons.com/news/specifications/DIDs-Ratified/",
-            "title": "DIDs Ratified"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2015-10",
-          "event": "Allen, Drummond Reed and others in the XDI Registry Working Group formulated a decentralized, rootless identifier registry; a strawman was presented at IIW 21 (27-29 October 2015). A DPKI paper followed at the November 2015 Rebooting the Web of Trust workshop.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.blockchaincommons.com/news/specifications/DIDs-Ratified/",
-            "title": "DIDs Ratified"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2016-06",
-          "event": "Princeton and Blockstack Labs published Blockstack at USENIX ATC 2016: a blockchain-based naming and PKI system that maps user-controlled names to public keys without a central authority. It reports operating results from a Namecoin-based deployment and a production PKI for 55,000 users.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.usenix.org/conference/atc16/technical-sessions/presentation/ali",
-            "title": "Blockstack: A Global Naming and Storage System Secured by Blockchains"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2017-07-10",
-          "event": "The BTCR virtual hackathon (2017-07-10 to 2017-07-16) built a spec and code for Bitcoin-based DIDs. It produced working DID identifiers with verifiable DDOs and claims signed with Bitcoin keys, plus Tx Ref converters in three languages.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://github.com/WebOfTrustInfo/btcr-hackathon",
-            "title": "BTCR Hackathon: virtual hackathon for Bitcoin-based Decentralized Identifiers"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-07-31",
-          "event": "The Sovrin Foundation moved its identity ledger from the Alpha network to the live Provisional network, with ten Stewards running validator nodes and accepting transactions. Sovrin identifiers are DIDs per Sovrin's own documentation.",
-          "confidence": "low",
-          "source": {
-            "url": "http://www.windley.com/archives/2017/07/launching_the_sovrin_network.shtml",
-            "title": "Launching the Sovrin Network"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-08-08",
-          "event": "Microsoft announced general availability of Microsoft Entra Verified ID, a decentralized-identity service for issuing and verifying credentials, included with every Azure Active Directory subscription. Its credentials are signed with did:web DIDs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcommunity.microsoft.com/blog/identity/microsoft-entra-verified-id-now-generally-available/3295506",
-            "title": "Microsoft Entra Verified ID now generally available"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Decentralized Identity: peak, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Decentralized Identity",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2021-025"
-        },
-        {
-          "year": 2022,
-          "statement": "Decentralized Identity: peak, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Decentralized Identity",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2022-023"
-        }
-      ]
-    },
     "tech:synthetic-identity-detection-0779ebc6-62b4-4502-8ed9-6273d2f98750": {
       "level": 8,
       "explainer": "synthetic-identity-detection",
@@ -5012,6 +5140,379 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-587"
+        }
+      ]
+    },
+    "tech:digital-wallets-3322fcac-de2f-483c-b173-4308a712b541": {
+      "level": 9,
+      "explainer": "digital-wallets",
+      "explainer_text": {
+        "headline": "A digital wallet uses tokenization to keep sensitive card data away from the checkout.",
+        "caption": "Paying contactless with a biometric check means less card handling and less exposure of payment data."
+      },
+      "description": [
+        "Digital wallets are software applications that securely store payment credentials, cryptocurrency keys, and digital identity documents, enabling contactless and online transactions. Leading services like Apple Pay, Google Pay, and Alipay have achieved broad adoption by integrating with point-of-sale systems and e-commerce platforms. Beyond payments, these wallets are expanding to manage loyalty programs, transit passes, and verifiable credentials such as driver's licenses, leveraging tokenization and biometric authentication for enhanced security and user experience.",
+        "The financial industry is driven by the need for both convenience and robust security at checkout. Digital wallets directly address this by reducing the need for physical card handling and minimizing the exposure of sensitive payment data. Accelerated smartphone penetration and the growing preference for contactless payments have further fueled their adoption. The technology is also becoming a key interface for emerging financial trends, including central bank digital currencies (CBDCs), stablecoins, and the use of verifiable credentials, positioning wallets as a central hub for users' financial and digital identities.",
+        "While adoption is high, challenges remain regarding interoperability between different wallet providers and merchant systems, building sustained consumer trust, and navigating evolving regulatory frameworks for digital assets and identity management. As the financial ecosystem continues its digital transformation and programmable money gains traction, digital wallets are poised to become the primary gateway for individuals interacting with financial services and managing their digital assets."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1992-08",
+          "event": "Chaum described personal card computers ('representatives') that store and manage a person's cash, pseudonyms and credentials, and pay in untraceable electronic cash.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.cise.ufl.edu/~nemo/anonymity/papers/Chaum_Achieving_Electronic_Privacy.htm",
+            "title": "Achieving Electronic Privacy (Scientific American, August 1992)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1995",
+          "event": "The CAFE project (ESPRIT 7023) built pocket electronic wallets with an infrared interface that use smartcards to store money, plus a multi-currency purse system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dud.inf.tu-dresden.de/sirene/projects/cafe/index.html",
+            "title": "CAFE - Conditional Access For Europe"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1995-10",
+          "event": "CAFE electronic wallets and purse ran in a user trial on the premises of the European Commission in Brussels, starting October 1995.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dud.inf.tu-dresden.de/sirene/projects/cafe/index.html",
+            "title": "CAFE - Conditional Access For Europe"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2003-12-17",
+          "event": "NTT Docomo began the i-mode FeliCa preview service: 5,000 FeliCa phones went to 27 partner companies for real use (transit, e-money, ID).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.docomo.ne.jp/english/info/media_center/pr/2003/001127.html",
+            "title": "i-mode Phones with FeliCa IC Chip to be Used in Trial Services"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-07-10",
+          "event": "NTT Docomo put Osaifu-Keitai wallet phones on sale (P506iC) with Edy e-money; users paid by tapping the phone.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Osaifu-Keitai",
+            "title": "Osaifu-Keitai"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023",
+          "event": "Worldpay reported that digital wallets handled 50% of global e-commerce and 30% of point-of-sale consumer spend in 2023 ($13.9 trillion), across many suppliers.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.worldpay.com/en-SG/press-releases/worldpay-global-payments-report-2024-digital-wallet-maturity",
+            "title": "Worldpay Global Payments Report 2024: Digital Wallet Maturity Ushers in a Golden Age of Payments"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "ARK's research shows globally, mobile value transfers are expected to grow 5-fold and to reach $30 trillion by 2022.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2018-014"
+        },
+        {
+          "year": 2019,
+          "statement": "If the value of a digital wallet customer were that of a bank customer, digital wallet providers could be worth approximately $700 billion in 2023",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2019-003"
+        },
+        {
+          "year": 2019,
+          "statement": "**Calculated based on ARK's estimate that there will be 200 million digital wallet customers by 2023.",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2019-004"
+        },
+        {
+          "year": 2019,
+          "statement": "Mobile Value Transfers Could Reach $55 Trillion by 2022.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2019-005"
+        },
+        {
+          "year": 2020,
+          "statement": "In the US, digital wallets could be valued at $800 billion by 2024, 27x the $29.5 billion today.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2020-026"
+        },
+        {
+          "year": 2020,
+          "statement": "Estimated 220 million digital wallet users in the US by 2024",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2020-027"
+        },
+        {
+          "year": 2020,
+          "statement": "digital wallets will reduce the amount of revolving credit card debt sitting on bank balance sheets from $740 billion in 2018 to $483 billion by 2028.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2020-028"
+        },
+        {
+          "year": 2021,
+          "statement": "According to ARK's research, digital wallets are valued between $250 and $1,900 per user today but could scale to $20,000 per user, representing a $4.6 trillion opportunity in the US by 2025.",
+          "verdict": "ungradable",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2021-015"
+        },
+        {
+          "year": 2021,
+          "statement": "230 Million Digital Wallet Users by 2025",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2021-016"
+        },
+        {
+          "year": 2021,
+          "statement": "bank interest income on credit cards fell more than 10%, or roughly $16 billion in 2020 and is likely to drop more than 25% further, from $130 billion in 2019 to $95 billion by 2025.",
+          "verdict": "miss",
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2021-017"
+        },
+        {
+          "year": 2022,
+          "statement": "The US Digital Wallet Opportunity Could Scale 69% At An Annual Rate From More Than $400 Billion In 2021 To $5.7 Trillion In 2026.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2022-019"
+        },
+        {
+          "year": 2022,
+          "statement": "The Global Digital Wallet Opportunity Could Scale 78% At An Annual Rate From $1.1 Trillion To $20 Trillion In 2026.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2022-020"
+        },
+        {
+          "year": 2023,
+          "statement": "US digital wallet users will increase 7% at an annual rate during the next eight years, from ~160 million in 2022 to more than 260 million",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2023-018"
+        },
+        {
+          "year": 2023,
+          "statement": "the number of global digital wallet users increases 8% at an annual rate, hitting 5.6 billion, 65% of the global population, by 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2023-019"
+        },
+        {
+          "year": 2023,
+          "statement": "Closed-Loop Transactions Could Account For More Than 50% Of Digital Wallet Payments By 2030",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2023-020"
+        },
+        {
+          "year": 2024,
+          "statement": "total C2B digital wallet payments should increase 20% at an annual rate during the next seven years, from ~$2 trillion in 2023 to ~$7 trillion in 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2024-021"
+        },
+        {
+          "year": 2024,
+          "statement": "the core revenue of Block's Square, Shopify, and Toast should increase 22% at an annual rate during the next seven years, from $7 billion in 2023 to $27 billion in 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2024-022"
+        },
+        {
+          "year": 2024,
+          "statement": "employee digital wallets could generate $25 billion of gross revenue on the $1 trillion in addressable payroll opportunities in 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2024-023"
+        },
+        {
+          "year": 2025,
+          "statement": "digital wallets empowered by AI purchasing agents ... could account for 72% of all e-commerce transactions by 2030.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2025-006"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital wallets are evolving beyond payments, integrating identity verification, biometric authentication, and flexible spending options.",
+          "verdict": null,
+          "about": {
+            "title": "Digital wallets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-579"
+        }
+      ]
+    },
+    "tech:decentralized-identity-reputation-systems-f8f930bc-9c1f-4323-9e8e-f01d4e6737ac": {
+      "level": 8,
+      "explainer": "decentralized-identity-reputation-systems",
+      "explainer_text": {
+        "headline": "A signed credential can be verified without exposing the personal data behind it.",
+        "caption": "People control their own identity data, while their past actions build a reputation in trust registries that work across platforms."
+      },
+      "description": [
+        "Decentralized identity and reputation systems replace siloed logins with user-held cryptographic keys and verifiable attestations issued by trusted institutions or peer networks. Selective disclosure lets users prove attributes without exposing full identity histories.",
+        "Applied across digital banking, anti-bot verification, enterprise access control, and public eID wallets, interoperability across competing standards and user-friendly key backup remain primary adoption hurdles."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1981-02",
+          "event": "Chaum describes digital pseudonyms: public keys that verify signatures made by an anonymous holder, usable for rosters of untraceable pseudonyms.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://people.csail.mit.edu/rivest/voting/papers/Chaum-UntraceableElectronicMailReturnAddressesAndDigitalPseudonyms.txt",
+            "title": "Untraceable Electronic Mail, Return Addresses, and Digital Pseudonyms"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1985-10",
+          "event": "Chaum publishes a design for credentials issued under one pseudonym and transformed for showing under others, unlinkable, with a personal card computer the individual controls.",
+          "confidence": "high",
+          "source": {
+            "url": "https://nakamotoinstitute.org/library/security-without-identification/",
+            "title": "Security without Identification: Transaction Systems to Make Big Brother Obsolete"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-11-15",
+          "event": "City of Zug starts issuing blockchain-based self-sovereign digital IDs to residents with the uPort app; officials verify residency and sign the credential. The pilot phase began on 15 Nov 2017 with real citizens.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://interoperable-europe.ec.europa.eu/collection/egovernment/document/swiss-city-zug-issues-ethereum-blockchain-based-eids",
+            "title": "Swiss city Zug issues Ethereum blockchain-based eIDs"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-08-08",
+          "event": "Microsoft announces general availability of Entra Verified ID, a managed verifiable credentials service for issuing, presenting and verifying credentials, included with any Azure AD subscription.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/microsoft-entra-verified-id-now-generally-available/3295506",
+            "title": "Microsoft Entra Verified ID now generally available"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "In the next 18 to 24 months, entities across the globe will likely begin exploring blockchain opportunities that involve some aspects of digital reputation.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Blockchain (digital identity and reputation)",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2017-007"
+        },
+        {
+          "year": 2021,
+          "statement": "Decentralized Identity: peak, plateau in 2-5 years",
+          "verdict": null,
+          "about": {
+            "title": "Decentralized Identity",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2021-025"
+        },
+        {
+          "year": 2022,
+          "statement": "Decentralized Identity: peak, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Decentralized Identity",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2022-023"
+        },
+        {
+          "year": 2025,
+          "statement": "A significant shift is occurring in how organizations handle digital identity and credentials, moving away from centralized databases toward systems that give individuals control over their own information.",
+          "verdict": null,
+          "about": {
+            "title": "Self-Sovereign Identity Solutions with Privacy Focus",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-147"
         }
       ]
     },
@@ -5949,6 +6450,113 @@
         }
       ]
     },
+    "tech:quantum-compass-2b9ffe4d-21f5-455c-a3a0-c8f6dd499642": {
+      "level": 7,
+      "explainer": "quantum-compass",
+      "explainer_text": {
+        "headline": "A quantum compass reads movement from changes in atoms, so it needs no satellite signal.",
+        "caption": "It can work underground or underwater, but size, cost and the need for vacuum and extreme cold still limit its use."
+      },
+      "description": [
+        "A quantum compass, also called a quantum inertial navigation system, determines position and orientation without relying on external signals such as GPS. It typically uses ultra-cold atoms and atom interferometry to measure acceleration and rotation, reading minute changes in atomic states caused by movement. Nitrogen-vacancy diamond magnetometers are another sensor type, measuring anomalies in Earth's magnetic field. Because atomic properties respond to subtle shifts in magnetic fields, gravitational fields or rotation, these sensors reach precision far beyond classical sensors.",
+        "That precision supports long-duration navigation without satellite signals. The main advantage is independence from satellite infrastructure, which is valuable where GPS is weak or unavailable, such as in urban canyons, underground tunnels and underwater locations. In defense and maritime security, GPS-denied positioning protects submarines, naval vessels and uncrewed aircraft against jamming and spoofing.",
+        "As of 2026, research institutions and companies were developing quantum navigation sensors, and initial field tests were underway. Current work focuses on shrinking laboratory cold-atom assemblies into rugged, low-power field units. Practical deployment still faces hurdles in sensor size, cost and the need for controlled environments such as vacuum and ultra-cold temperatures. Continued miniaturization and cost reduction are key to making quantum compasses viable alternatives or complements to existing navigation."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1979-04-23",
+          "event": "Werner, Staudenmann and Colella observed the effect of Earth's rotation on the quantum-mechanical phase of the neutron in a neutron interferometer.",
+          "confidence": "high",
+          "source": {
+            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.42.1103",
+            "title": "Effect of Earth's Rotation on the Quantum Mechanical Phase of the Neutron"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1989-08",
+          "event": "John Clauser proposed ultra-sensitive inertial sensors (gyroscopes, accelerometers) based on low-velocity neutral-atom matter-wave interferometry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19900010661",
+            "title": "Ultra-sensitive inertial sensors via neutral-atom interferometry"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1991-07-08",
+          "event": "Riehle et al. measured Sagnac rotation shifts in a calcium atomic-beam Ramsey interferometer, the first atom-interferometer rotation sensing experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5467850-optical-ramsey-spectroscopy-rotating-frame-sagnac-effect-matter-wave-interferometer",
+            "title": "Optical Ramsey spectroscopy in a rotating frame: Sagnac effect in a matter-wave interferometer"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2018-11-09",
+          "event": "Imperial College London and M Squared announced the UK's first transportable, standalone quantum accelerometer for navigation.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.imperial.ac.uk/news/188973/quantum-compass-could-allow-navigation-without/",
+            "title": "Quantum 'compass' could allow navigation without relying on satellites"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2023-05-26",
+          "event": "Imperial College London sailed a prototype ultracold-atom quantum accelerometer in a Qinetiq NavyPOD aboard the Royal Navy research ship XV Patrick Blackett.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.imperial.ac.uk/news/245114/quantum-sensor-future-navigation-system-tested/",
+            "title": "Quantum sensor for a future navigation system tested aboard Royal Navy ship"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2024-05",
+          "event": "Infleqtion flew a Bose-Einstein-condensate quantum navigation rig aboard a BAe 146 test aircraft, a proof-of-principle GPS-free flight.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/accelerometer-quantum-bose-einstein-2668431019",
+            "title": "Quantum accelerometer flight trial (IEEE Spectrum)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-07-16",
+          "event": "Q-CTRL ran its quantum dual gravimeter for GPS-denied navigation aboard the Royal Australian Navy vessel MV Sycamore; it ran without human intervention for over 144 hours.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.defenceconnect.com.au/joint-capabilities/16441-q-ctrl-delivers-breakthrough-quantum-navigation-trial-with-royal-australian-navy",
+            "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Quantum sensors collect data at the atomic level to sense changes in motion, and within electric and magnetic fields.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Quantum Sensing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-448"
+        },
+        {
+          "year": 2025,
+          "statement": "Quantum sensing leverages the unique properties of quantum systems, such as entanglement, quantum interference, and quantum state squeezing, to achieve highly precise measurements.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Sensing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-481"
+        }
+      ]
+    },
     "tech:resilient-microgrids-98803174-7adf-41f2-a91d-d47e1837be2f": {
       "level": 8,
       "explainer": "resilient-microgrids",
@@ -6447,113 +7055,6 @@
         }
       ]
     },
-    "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00": {
-      "level": 7,
-      "explainer": "quantum-compass",
-      "explainer_text": {
-        "headline": "A quantum compass reads movement from changes in atoms, so it needs no satellite signal.",
-        "caption": "It can work underground or underwater, but size, cost and the need for vacuum and extreme cold still limit its use."
-      },
-      "description": [
-        "A quantum compass, also called a quantum inertial navigation system, determines position and orientation without relying on external signals such as GPS. It typically uses ultra-cold atoms and atom interferometry to measure acceleration and rotation, reading minute changes in atomic states caused by movement. Nitrogen-vacancy diamond magnetometers are another sensor type, measuring anomalies in Earth's magnetic field. Because atomic properties respond to subtle shifts in magnetic fields, gravitational fields or rotation, these sensors reach precision far beyond classical sensors.",
-        "That precision supports long-duration navigation without satellite signals. The main advantage is independence from satellite infrastructure, which is valuable where GPS is weak or unavailable, such as in urban canyons, underground tunnels and underwater locations. In defense and maritime security, GPS-denied positioning protects submarines, naval vessels and uncrewed aircraft against jamming and spoofing.",
-        "As of 2026, research institutions and companies were developing quantum navigation sensors, and initial field tests were underway. Current work focuses on shrinking laboratory cold-atom assemblies into rugged, low-power field units. Practical deployment still faces hurdles in sensor size, cost and the need for controlled environments such as vacuum and ultra-cold temperatures. Continued miniaturization and cost reduction are key to making quantum compasses viable alternatives or complements to existing navigation."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1979-04-23",
-          "event": "Werner, Staudenmann and Colella observed the effect of Earth's rotation on the quantum-mechanical phase of the neutron in a neutron interferometer.",
-          "confidence": "high",
-          "source": {
-            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.42.1103",
-            "title": "Effect of Earth's Rotation on the Quantum Mechanical Phase of the Neutron"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1989-08",
-          "event": "John Clauser proposed ultra-sensitive inertial sensors (gyroscopes, accelerometers) based on low-velocity neutral-atom matter-wave interferometry.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19900010661",
-            "title": "Ultra-sensitive inertial sensors via neutral-atom interferometry"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991-07-08",
-          "event": "Riehle et al. measured Sagnac rotation shifts in a calcium atomic-beam Ramsey interferometer, the first atom-interferometer rotation sensing experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5467850-optical-ramsey-spectroscopy-rotating-frame-sagnac-effect-matter-wave-interferometer",
-            "title": "Optical Ramsey spectroscopy in a rotating frame: Sagnac effect in a matter-wave interferometer"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2018-11-09",
-          "event": "Imperial College London and M Squared announced the UK's first transportable, standalone quantum accelerometer for navigation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.imperial.ac.uk/news/188973/quantum-compass-could-allow-navigation-without/",
-            "title": "Quantum 'compass' could allow navigation without relying on satellites"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2023-05-26",
-          "event": "Imperial College London sailed a prototype ultracold-atom quantum accelerometer in a Qinetiq NavyPOD aboard the Royal Navy research ship XV Patrick Blackett.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.imperial.ac.uk/news/245114/quantum-sensor-future-navigation-system-tested/",
-            "title": "Quantum sensor for a future navigation system tested aboard Royal Navy ship"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2024-05",
-          "event": "Infleqtion flew a Bose-Einstein-condensate quantum navigation rig aboard a BAe 146 test aircraft, a proof-of-principle GPS-free flight.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/amp/accelerometer-quantum-bose-einstein-2668431019",
-            "title": "Quantum accelerometer flight trial (IEEE Spectrum)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-07-16",
-          "event": "Q-CTRL ran its quantum dual gravimeter for GPS-denied navigation aboard the Royal Australian Navy vessel MV Sycamore; it ran without human intervention for over 144 hours.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.defenceconnect.com.au/joint-capabilities/16441-q-ctrl-delivers-breakthrough-quantum-navigation-trial-with-royal-australian-navy",
-            "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Quantum sensors collect data at the atomic level to sense changes in motion, and within electric and magnetic fields.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Quantum Sensing",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-448"
-        },
-        {
-          "year": 2025,
-          "statement": "Quantum sensing leverages the unique properties of quantum systems, such as entanglement, quantum interference, and quantum state squeezing, to achieve highly precise measurements.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Sensing",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-481"
-        }
-      ]
-    },
     "tech:vehicle-to-grid-v2g-integration-ec2f6c99-8b7b-4aac-9957-93a036524993": {
       "level": 7,
       "explainer": "vehicle-to-grid",
@@ -6955,43 +7456,5 @@
         }
       ]
     }
-  },
-  "compare_family": "Airports",
-  "compare_peers": [
-    {
-      "slug": "netherlands-schiphol",
-      "name": "Royal Schiphol Group",
-      "country": "Netherlands",
-      "href": "/compare/uae-dubai-airports/netherlands-schiphol",
-      "brief_href": "/compare/uae-dubai-airports/netherlands-schiphol/brief"
-    },
-    {
-      "slug": "germany-frankfurt",
-      "name": "Frankfurt Airport (Fraport AG)",
-      "country": "Germany",
-      "href": "/compare/uae-dubai-airports/germany-frankfurt",
-      "brief_href": "/compare/uae-dubai-airports/germany-frankfurt/brief"
-    },
-    {
-      "slug": "france-paris-cdg",
-      "name": "Paris-Charles de Gaulle Airport (Groupe ADP)",
-      "country": "France",
-      "href": "/compare/uae-dubai-airports/france-paris-cdg",
-      "brief_href": "/compare/uae-dubai-airports/france-paris-cdg/brief"
-    },
-    {
-      "slug": "singapore-changi",
-      "name": "Changi Airport Group",
-      "country": "Singapore",
-      "href": "/compare/uae-dubai-airports/singapore-changi",
-      "brief_href": "/compare/uae-dubai-airports/singapore-changi/brief"
-    },
-    {
-      "slug": "us-atlanta-atl",
-      "name": "Hartsfield-Jackson Atlanta International Airport (ATL)",
-      "country": "United States",
-      "href": "/compare/uae-dubai-airports/us-atlanta-atl",
-      "brief_href": "/compare/uae-dubai-airports/us-atlanta-atl/brief"
-    }
-  ]
+  }
 }
