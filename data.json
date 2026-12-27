@@ -764,6 +764,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Execution momentum is strong: Dubai awarded AED 56.5 billion in new DWC Phase 1 contracts in November (pushing total awards near AED 80 billion), approved an AED 2 billion Metro extension for 2031, and committed AED 16 billion in separate DXB/DWC bridge upgrades to sustain DXB after its 95.2M-passenger 2025 record. The binding risks are multi-package contractor coordination and potential cash-flow drag if regional airspace shocks depress DXB aeronautical revenue.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-202611-dwc-aed56b-contracts",
+        "sig-20261128-dxb-dwc-16b-bridge-upgrades",
+        "sig-20261110-dwc-metro-2b-extension",
+        "sig-202602-dxb-2025-record"
+      ],
+      "flip_conditions": [
+        "Major DWC substructure or 14-station APM packages slip by more than 12 months, pushing Phase 1 handover past 2032.",
+        "Prolonged DXB traffic weakness forces Dubai Airports to defer part of the AED 16 billion DXB/DWC bridge upgrade programme."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -776,6 +789,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Recovery is underway but staggered into Q1 2027: after UAE airspace reopened in May, DXB's 9M 2026 traffic was down 28.1% YoY to 50.4M (narrowing to -22.1% in Q3), while extended EASA conflict-zone bulletins through January 2027 keep foreign carriers like Cathay Pacific, Singapore Airlines, United, and KLM returning only between January and March 2027. Home carriers Emirates and flydubai plus dual-hub cargo command buffers kept 6M passengers and 213,000 tonnes moving during the spring disruption.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-202611-dxb-9m-2026-traffic",
+        "sig-20261124-middle-east-czib-extended",
+        "sig-20261118-dxb-foreign-carriers-return",
+        "sig-20260505-dxb-airspace-restored"
+      ],
+      "flip_conditions": [
+        "EASA lifts Persian Gulf conflict-zone bulletins after 31 January 2027 and foreign carriers restore full DXB schedules by end-Q1 2027.",
+        "Renewed regional escalations trigger another UAE airspace restriction or extend foreign-carrier suspensions into summer 2027."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -788,6 +814,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Dropping the Boeing 777X from Emirates' 2027 plan after GE9X seal setbacks caps seat growth per slot at constrained DXB, forcing Emirates to lean on A380/777-300ER retrofits while deploying right-sized A350-900s to open Helsinki and re-gauge Orlando. Although Riyadh Air entered DXB in June 2026, persistent Level-1 airspace warnings around Riyadh temporarily slow Saudi Arabia's hub ramp relative to Dubai's restored network.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-202612-emirates-777x-dropped",
+        "sig-202606-riyadh-air-dubai-launch",
+        "sig-20261205-emirates-a350-orlando",
+        "sig-20261001-emirates-a350-helsinki"
+      ],
+      "flip_conditions": [
+        "Boeing and GE Aerospace certify the 777-9 engine seal fix in 2027, restoring Emirates' 2028 widebody upgauging schedule.",
+        "Riyadh airspace restrictions lift and Riyadh Air scales widebody connecting banks rapidly enough to draw long-haul transfer share away from DXB."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -800,92 +839,129 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Yes—GDRFA's biometric Red Carpet clears up to 10 travellers in 3.4 seconds (cutting transit times by over 60% without new concrete), Joby executed the first piloted 10-minute eVTOL flights from DXB's completed 170,000-pax vertiport to Dubai Marina, and flydubai launched three 737-800 freighters alongside dnata's dual-hub cargo command centre. Together they lift DXB's effective capacity and premium yield before DWC opens, though Doha's 700-touchpoint biometric rollout keeps competitive pressure high.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-202610-dxb-red-carpet-biometrics",
+        "sig-202612-joby-dxb-marina-flights",
+        "sig-20261020-skyports-dxb-vertiport",
+        "sig-202609-flydubai-freighters"
+      ],
+      "flip_conditions": [
+        "Joby commercial air-taxi certification or vertiport operations slip past 2027, deferring premium multimodal transfer revenue.",
+        "Doha's SITA Fast Pass rollout erodes DXB's transfer-time advantage before Red Carpet biometrics expand across all DXB concourses."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at DXB per year",
-      "value": 86.4,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.27,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2019-12-31",
-      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2010-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at DXB per year",
-      "value": 25.9,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.2,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2020-12-31",
-      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2011-12-31",
+      "source": "https://media.dubaiairports.ae/dubai-international-registers-a-record-51-million-passengers-in-2011/",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at DXB per year",
-      "value": 29.1,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.28,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2021-12-31",
-      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2012-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at DXB per year",
-      "value": 66.1,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.44,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2022-12-31",
-      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2013-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at DXB per year",
-      "value": 87,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.37,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2023-12-31",
-      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2014-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at DXB per year",
-      "value": 92.3,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.51,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2024-12-31",
-      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2015-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-strengthens-hold-on-top-spot-for-international-traffic-with-78m-passengers-in-2015/",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at DXB per year",
-      "value": 95.2,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.59,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2025-12-31",
-      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2016-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-extends-its-lead-as-1-airport-for-international-passengers/",
+      "visibility": "public"
+    },
+    {
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.65,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2017-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-retains-1-rank-for-international-traffic/",
+      "visibility": "public"
+    },
+    {
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at DXB per year",
+      "value": 2.64,
+      "status": "actual",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2018-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-retains-title-as-1-international-airport2/",
       "visibility": "public"
     },
     {
@@ -976,6 +1052,114 @@
       "metric": "flights",
       "label": "Flights",
       "group": "Flights at DXB per year",
+      "value": 292662,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2010-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 326317,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2011-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 344245,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2012-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 369953,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2013-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 357339,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2014-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 406705,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2015-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-extends-its-lead-as-1-airport-for-international-passengers/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 418220,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2016-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-extends-its-lead-as-1-airport-for-international-passengers/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 409493,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2017-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-retains-1-rank-for-international-traffic/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 408251,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2018-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-retains-title-as-1-international-airport2/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
       "value": 373261,
       "status": "actual",
       "unit": "flights",
@@ -994,6 +1178,18 @@
       "node_id": "runways",
       "as_of": "2020-12-31",
       "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at DXB per year",
+      "value": 233375,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2021-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-retains-title-of-worlds-busiest-international-airport-with-291m-passengers-in-2021/",
       "visibility": "public"
     },
     {
@@ -1045,15 +1241,15 @@
       "visibility": "public"
     },
     {
-      "metric": "dxb_9m_passengers",
-      "label": "DXB 9M 2026 passengers",
-      "group": "Year-to-date passengers at DXB",
-      "value": 50.4,
+      "metric": "rooftop_solar",
+      "label": "Rooftop solar capacity",
+      "group": "Installed solar capacity across DXB and DWC",
+      "value": 39,
       "status": "actual",
-      "unit": "million",
-      "node_id": "dxb",
-      "as_of": "2026-09-30",
-      "source": "https://media.dubaiairports.ae/dxb-welcomes-504-million-guests-as-dubai-airports-advances-technology-led-innovation/",
+      "unit": "MWp",
+      "node_id": "power",
+      "as_of": "2026-09-01",
+      "source": "https://www.arnnewscentre.ae/en/news/business/dubai-airports-announces-major-solar-energy-project/",
       "visibility": "public"
     },
     {
@@ -1069,15 +1265,207 @@
       "visibility": "public"
     },
     {
-      "metric": "rooftop_solar",
-      "label": "Rooftop solar capacity",
-      "group": "Installed solar capacity across DXB and DWC",
-      "value": 39,
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 47.2,
       "status": "actual",
-      "unit": "MWp",
-      "node_id": "power",
-      "as_of": "2026-09-01",
-      "source": "https://www.arnnewscentre.ae/en/news/business/dubai-airports-announces-major-solar-energy-project/",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2010-12-31",
+      "source": "https://media.dubaiairports.ae/dubai-international-registers-a-record-51-million-passengers-in-2011/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 51,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2011-12-31",
+      "source": "https://media.dubaiairports.ae/dubai-international-registers-a-record-51-million-passengers-in-2011/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 57.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2012-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 66.4,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2013-12-31",
+      "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport#Traffic_and_statistics",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 70.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2014-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-strengthens-hold-on-top-spot-for-international-traffic-with-78m-passengers-in-2015/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 78,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2015-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-strengthens-hold-on-top-spot-for-international-traffic-with-78m-passengers-in-2015/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 83.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2016-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-extends-its-lead-as-1-airport-for-international-passengers/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 88.2,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2017-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-retains-1-rank-for-international-traffic/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 89.1,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2018-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-retains-title-as-1-international-airport2/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 86.4,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2019-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 25.9,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2020-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 29.1,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2021-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 66.1,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2022-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 87,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2023-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 92.3,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2024-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at DXB per year",
+      "value": 95.2,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2025-12-31",
+      "source": "https://media.dubaiairports.ae/dxb-sets-global-benchmark-as-record-traffic-become-the-norm/",
+      "visibility": "public"
+    },
+    {
+      "metric": "dxb_9m_passengers",
+      "label": "DXB 9M 2026 passengers",
+      "group": "Year-to-date passengers at DXB",
+      "value": 50.4,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "dxb",
+      "as_of": "2026-09-30",
+      "source": "https://media.dubaiairports.ae/dxb-welcomes-504-million-guests-as-dubai-airports-advances-technology-led-innovation/",
       "visibility": "public"
     }
   ],
@@ -2927,7 +3315,7 @@
       "added_at": "2026-12-25T18:35:00Z"
     }
   ],
-  "built_at": "2026-12-25T23:30:34.077Z",
+  "built_at": "2026-12-26T13:16:03.307Z",
   "implications": [
     {
       "id": "imp-777x-gauge-gap",
@@ -2940,6 +3328,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Without 777-9 deliveries in 2027, Emirates must rely longer on aging A380/777-300ER retrofits and smaller A350s, capping seat-growth per slot at constrained DXB.",
+      "belief_delta": "Before this signal, Emirates counted on 777-9 deliveries in 2027 to lift seats per slot at capacity-capped DXB; now dropping the 777X from 2027 plans forces heavier reliance on retrofitted A380s and smaller A350s.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -2970,6 +3359,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Swapping 777s for A350s on long-thin US routes frees larger widebodies for trunk markets and grows high-margin Premium Economy connecting traffic at DXB.",
+      "belief_delta": "Before this signal, long-haul US routes tied up Emirates' largest Boeing 777s; now deploying 298-seat A350s with Premium Economy on Orlando frees bigger widebodies for slot-constrained trunk markets.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3000,6 +3390,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A 28.1% YoY contraction in 9M 2026 traffic demonstrates that geopolitical airspace closures can abruptly depress aeronautical and retail cash flows needed to fund DWC.",
+      "belief_delta": "Before this signal, DXB's 2025 record of 95.2M guests implied uninterrupted cash generation for DWC; now a 28.1 percent 9M 2026 traffic drop shows geopolitical airspace closures can abruptly squeeze hub cash flows.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3015,6 +3406,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Dedicated AED 16B bridge capex keeps DXB competitive through 2032 while incrementally preparing DWC for flydubai's phased operational shift.",
+      "belief_delta": "Before this signal, capital attention focused almost entirely on the AED 128B DWC mega-terminal; now awarding over AED 7.5B of a separate AED 16B bridge programme confirms DXB will be actively upgraded through 2032.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3030,6 +3422,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Extended EASA conflict-zone advisories keep European and North American carriers cautious on Gulf overflights and sustain demand for resilient navigation.",
+      "belief_delta": "Before this signal, lifting UAE airspace restrictions in May was expected to normalize foreign-carrier overflights quickly; now EASA extending Gulf conflict-zone bulletins into 2027 keeps Western carriers cautious.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3106,6 +3499,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Awarding AED 56.5B in concurrent Phase 1 packages de-risks the 2032 opening timeline but intensifies supply-chain and workforce coordination complexity.",
+      "belief_delta": "Before this signal, DWC Phase 1's 2032 target faced early procurement skepticism; now awarding AED 56.5B in concurrent packages (reaching ~AED 80B total) shifts the main risk from funding to mega-project contractor coordination.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -3121,6 +3515,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Direct Metro service opening in 2031—one year ahead of DWC Phase 1—resolves landside workforce and passenger access risk for the remote Dubai South site.",
+      "belief_delta": "Before this signal, DWC's remote Dubai South location posed a major landside access risk for passengers and staff; now approving an AED 2B Metro extension for 2031 secures rail connectivity a year ahead of Phase 1.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -3166,6 +3561,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Completing the world's first commercial airport vertiport with direct metro integration gives DXB a high-margin premium transfer channel ahead of global hub peers.",
+      "belief_delta": "Before this signal, vertiport infrastructure lagged eVTOL flight timelines; now technical completion of DXB's 170,000-pax metro-linked vertiport gives Dubai an operational first-mover edge in premium transfers.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3196,6 +3592,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "flydubai's 150 A321neo order starting in 2031 locks in medium-haul feeder growth timed directly to DWC Phase 1's 2032 opening.",
+      "belief_delta": "Before this signal, flydubai's growth depended solely on Boeing single-aisle deliveries; now a binding $24B order for 150 Airbus A321neos from 2031 removes single-OEM risk and aligns feeder scale with DWC Phase 1.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -3211,6 +3608,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Extended foreign-carrier suspensions prolong DXB's recovery into Q1 2027 and increase short-term reliance on home carriers Emirates and flydubai.",
+      "belief_delta": "Before this signal, DXB's rebound was expected to bring all major foreign airlines back before year-end; now staggered resumptions stretching into Q1 2027 deepen short-term reliance on Emirates and flydubai.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3242,6 +3640,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "First-in-world airport-to-city eVTOL flights differentiate DXB for premium travellers and create a blueprint for DWC's longer urban transfer distances.",
+      "belief_delta": "Before this signal, airport eVTOL air taxis were a distant concept; now Joby's piloted 10-minute DXB–Dubai Marina flights prove urban air mobility as an operational premium transfer channel and DWC blueprint.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3287,6 +3686,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Persistent Level-1 airspace warnings and flight restrictions in Riyadh temporarily slow Saudi Arabia's hub ramp relative to Dubai's restored UAE airspace.",
+      "belief_delta": "Before this signal, Saudi Arabia's Riyadh hub ramp looked poised to pressure DXB immediately; now persistent Level-1 airspace warnings around Riyadh temporarily slow rival hub scaling relative to Dubai.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -3345,7 +3745,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:uae-dubai-airports",
-    "checked_at": "2026-12-25T23:30:34.033Z",
+    "checked_at": "2026-12-26T13:16:03.226Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -3374,12 +3774,6 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "passengers",
-        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
         "entity_id": "cargo",
         "message": "Measure 'Cargo' (cargo) is stale (> 14 days since 2025-12-31)."
       },
@@ -3392,8 +3786,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "dxb_9m_passengers",
-        "message": "Measure 'DXB 9M 2026 passengers' (dxb_9m_passengers) is stale (> 14 days since 2026-09-30)."
+        "entity_id": "rooftop_solar",
+        "message": "Measure 'Rooftop solar capacity' (rooftop_solar) is stale (> 14 days since 2026-09-01)."
       },
       {
         "kind": "stale_measure",
@@ -3404,8 +3798,14 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "rooftop_solar",
-        "message": "Measure 'Rooftop solar capacity' (rooftop_solar) is stale (> 14 days since 2026-09-01)."
+        "entity_id": "passengers",
+        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "dxb_9m_passengers",
+        "message": "Measure 'DXB 9M 2026 passengers' (dxb_9m_passengers) is stale (> 14 days since 2026-09-30)."
       }
     ]
   },
@@ -4340,6 +4740,18 @@
             "title": "The Future Is Now"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Self-Healing System Technology",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
+        }
       ]
     },
     "tech:containerized-solar-mini-grid-systems-f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a": {
@@ -4384,6 +4796,28 @@
             "url": "http://www.pv-magazine.com/2017/10/26/redavia-completes-solar-minigrids-in-tanzania/",
             "title": "Redavia completes solar minigrids in Tanzania"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2012,
+          "statement": "Village-scale DC grids provide power for lighting and cell phones.",
+          "verdict": null,
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2012-001"
+        },
+        {
+          "year": 2012,
+          "statement": "Solar microgrids expand to another 40 Indian villages in 2012 (Mera Gao).",
+          "verdict": "hit",
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2012-001"
         }
       ]
     },
@@ -4537,6 +4971,48 @@
             "title": "PointPredictive launches Synthetic ID Alert to stop growing fraud concern for lenders"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "JPMorgan Chase spent $100 million to develop anti-fraud systems for consumer payments, which has paid off—its AI systems reduced fraud by 14% from 2017 to 2021.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-313"
+        },
+        {
+          "year": 2024,
+          "statement": "Financial institutions are increasingly utilizing AI to detect and reduce fraud.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-091"
+        },
+        {
+          "year": 2025,
+          "statement": "The battle against financial fraud has entered a new era, with AI emerging as both protector and threat.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-104"
+        },
+        {
+          "year": 2025,
+          "statement": "Fraud mitigation in insurance is evolving rapidly, with AI and machine learning at the forefront.",
+          "verdict": null,
+          "about": {
+            "title": "Fraud Mitigation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-587"
+        }
       ]
     },
     "tech:airport-robotics-turnaround-automation-d88dc07d-34cc-4aac-b07b-1b28c413fa33": {
@@ -4612,9 +5088,9 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
-        "Autonomous vehicles utilize a suite of sensors (radar, LiDAR, cameras) and sophisticated AI software to navigate without human intervention. Sensor data is fused to create an environmental model, enabling machine learning algorithms to detect objects, predict their behavior, and plan driving maneuvers. Different manufacturers employ varied strategies, with some focusing on vision-based systems and others on multi-sensor approaches combined with detailed mapping for geofenced operations.",
-        "The technology aims to enhance safety by reducing human error and unlock new mobility services like robotaxis and autonomous delivery. Current deployments are primarily in controlled or geofenced areas, such as commercial robotaxi services in specific urban locations and pilot programs for long-haul trucking and operations in confined industrial sites. Regulatory frameworks are gradually adapting to permit testing and limited commercial use, addressing safety and liability concerns.",
-        "Despite progress, widespread adoption faces obstacles. Handling unpredictable edge cases, adverse weather conditions, and complex interactions with other road users remains challenging. Public trust, the cost of sensor and computing hardware, map maintenance, and clear insurance policies are also significant considerations. Broader implementation is expected to occur first in constrained environments before expanding to general passenger transport."
+        "Autonomous vehicles integrate multi-modal sensing—cameras, radar, and often LiDAR—with real-time perception, prediction, and motion-planning software to drive safely in complex traffic environments. Capabilities are categorized from driver-assistance (SAE Level 2) to fully driverless operation within defined areas (Level 4) or everywhere (Level 5).",
+        "Commercial driverless robotaxi services now complete hundreds of thousands of paid weekly trips in several cities, alongside growing deployments in highway freight, mining haulage, last-mile delivery pods, and campus or resort shuttles.",
+        "Broad geographic expansion remains constrained by long-tail traffic edge cases, adverse weather sensing, regulatory fragmentation across jurisdictions, infrastructure mapping, and the capital cost of fleet operations."
       ],
       "history": [
         {
@@ -4863,6 +5339,78 @@
             "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
             "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1997,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1997-002"
+        },
+        {
+          "year": 1998,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1998-003"
+        },
+        {
+          "year": 1999,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1999-006"
+        },
+        {
+          "year": 2000,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2000-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Personal digital assistants (PDAs) and cell phones are becoming our portal to the world, our transaction devices, our ID and maybe one day our passport.",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2001-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Consumers with PDAs and cell phones are likely to use biometrics in two to three years (Visionics, a face recognition company).",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2001-002"
+        },
+        {
+          "year": 2002,
+          "statement": "Biometrics: peak, plateau in 5-10 years",
+          "verdict": "partial",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2002-006"
         }
       ]
     },
@@ -5276,6 +5824,18 @@
             "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
             "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
+          "verdict": "miss",
+          "about": {
+            "title": "Green hydrogen",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
         }
       ]
     },
@@ -5970,6 +6530,28 @@
             "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Quantum sensors collect data at the atomic level to sense changes in motion, and within electric and magnetic fields.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Quantum Sensing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-448"
+        },
+        {
+          "year": 2025,
+          "statement": "Quantum sensing leverages the unique properties of quantum systems, such as entanglement, quantum interference, and quantum state squeezing, to achieve highly precise measurements.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Sensing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-481"
+        }
       ]
     },
     "tech:vehicle-to-grid-v2g-integration-ec2f6c99-8b7b-4aac-9957-93a036524993": {
@@ -6142,6 +6724,88 @@
             "title": "China approves EHang EH216-S, world's first type-certified eVTOL"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-driven Airborne Taxi reaches widespread global use around 2035",
+          "verdict": null,
+          "about": {
+            "title": "Self-driven Airborne Taxi",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-110"
+        },
+        {
+          "year": 2019,
+          "statement": "Flying Taxis",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
+        },
+        {
+          "year": 2020,
+          "statement": "The first flying taxi stations are opening in 2020.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
+        },
+        {
+          "year": 2021,
+          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
+        },
+        {
+          "year": 2022,
+          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
+        },
+        {
+          "year": 2023,
+          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
+        },
+        {
+          "year": 2024,
+          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
+        },
+        {
+          "year": 2025,
+          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
+        }
       ]
     },
     "tech:urban-air-mobility-uam-platforms-3f1543fc-6f11-4d66-a96e-d9d7df23d96a": {
@@ -6207,7 +6871,127 @@
             "title": "China approves EHang EH216-S, world's first type-certified eVTOL"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-driven Airborne Taxi reaches widespread global use around 2035",
+          "verdict": null,
+          "about": {
+            "title": "Self-driven Airborne Taxi",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-110"
+        },
+        {
+          "year": 2019,
+          "statement": "Flying Taxis",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
+        },
+        {
+          "year": 2020,
+          "statement": "The first flying taxi stations are opening in 2020.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
+        },
+        {
+          "year": 2021,
+          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
+        },
+        {
+          "year": 2022,
+          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
+        },
+        {
+          "year": 2023,
+          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
+        },
+        {
+          "year": 2024,
+          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
+        },
+        {
+          "year": 2025,
+          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
+        }
       ]
     }
-  }
+  },
+  "compare_family": "Airports",
+  "compare_peers": [
+    {
+      "slug": "netherlands-schiphol",
+      "name": "Royal Schiphol Group",
+      "country": "Netherlands",
+      "href": "/compare/uae-dubai-airports/netherlands-schiphol",
+      "brief_href": "/compare/uae-dubai-airports/netherlands-schiphol/brief"
+    },
+    {
+      "slug": "germany-frankfurt",
+      "name": "Frankfurt Airport (Fraport AG)",
+      "country": "Germany",
+      "href": "/compare/uae-dubai-airports/germany-frankfurt",
+      "brief_href": "/compare/uae-dubai-airports/germany-frankfurt/brief"
+    },
+    {
+      "slug": "france-paris-cdg",
+      "name": "Paris-Charles de Gaulle Airport (Groupe ADP)",
+      "country": "France",
+      "href": "/compare/uae-dubai-airports/france-paris-cdg",
+      "brief_href": "/compare/uae-dubai-airports/france-paris-cdg/brief"
+    },
+    {
+      "slug": "singapore-changi",
+      "name": "Changi Airport Group",
+      "country": "Singapore",
+      "href": "/compare/uae-dubai-airports/singapore-changi",
+      "brief_href": "/compare/uae-dubai-airports/singapore-changi/brief"
+    },
+    {
+      "slug": "us-atlanta-atl",
+      "name": "Hartsfield-Jackson Atlanta International Airport (ATL)",
+      "country": "United States",
+      "href": "/compare/uae-dubai-airports/us-atlanta-atl",
+      "brief_href": "/compare/uae-dubai-airports/us-atlanta-atl/brief"
+    }
+  ]
 }
