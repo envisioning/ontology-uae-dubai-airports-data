@@ -1765,7 +1765,7 @@
       "canonical_title": "Construction Digital Twins",
       "canonical_summary": "Dynamic virtual replicas of construction sites, integrating real-time data for enhanced monitoring and optimization",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:urban-digital-twins-32f363e7-6078-4c77-bacb-aa34112f5d7e",
@@ -3929,6 +3929,8 @@
         "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 63% of global airlines surveyed.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "The recovery system takes in the state of flights, aircraft, crews and passengers after a disruption. Optimization algorithms and machine learning compare many possible plans, such as swapping aircraft or canceling one flight to protect others. Each plan must respect crew duty limits, maintenance windows and gate availability, and controllers approve one from a ranked list.",
         "Its job is to limit the knock-on effects of a disruption on the whole network. Manual recovery depends on experienced controllers working under time pressure, while the software can weigh far more options in the same window."
       ],
@@ -3983,6 +3985,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -4069,6 +4073,8 @@
         "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "Each drone carries cameras, a radio tag reader and navigation sensors. A method called SLAM builds a map of the warehouse while tracking the drone's position on it. The drone flies along high shelving, reads what is stored there and passes the data to the warehouse management system.",
         "These drones are for cycle counting, the routine checking of stock against records. They allow near-continuous verification instead of periodic manual batches, and can also spot misplaced items or safety hazards."
       ],
@@ -4195,6 +4201,8 @@
         "caption": "Planners can simulate a flood or a new transit line before anything physical is built."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An urban digital twin combines geographic map data, networked sensors and simulation software into a 3D replica. Live readings keep the replica in step with the real place, unlike a static map or architectural model. Planners change conditions in the model, for example by adding a transit line, and simulate the effects.",
         "A twin lets planners test traffic changes, evacuations, flooding or urban heat before acting in the physical city. It also gives agencies that work separately a common picture for their decisions."
       ],
@@ -4341,6 +4349,9 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
         "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
@@ -4405,6 +4416,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -4471,6 +4484,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -4577,6 +4592,8 @@
         "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers.",
         "An eVTOL aircraft spreads electric power among multiple small motors, an arrangement called distributed electric propulsion. Each motor drives a rotor or propeller. Together these produce the thrust that lifts the aircraft straight up and lowers it again for a vertical landing.",
         "The design is meant to carry passengers through the air over short distances in and around cities. Unlike a conventional airplane, it can rise and set down vertically."
       ],
@@ -4713,6 +4730,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -4789,6 +4808,8 @@
         "caption": "Power is generated and distributed on site, and the containerized format cuts deployment from months to weeks."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Rules, Fiction, Dependencies.",
         "One or two containers hold the main equipment of the mini-grid, including batteries, inverters and controls. They are delivered to the site, installed and connected to solar panels. The batteries store energy from the panels, and local wires carry power to nearby homes and businesses.",
         "These systems bring electricity to places such as villages without a national grid connection. Assembling the equipment in advance shortens the work on site, compared with designing and building each power station individually."
       ],
@@ -4855,6 +4876,8 @@
         "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Mobile robots and driverless tractors move bags and cargo around the aircraft, robotic arms handle loads, and drones inspect the airframe. Computer vision and machine learning let these machines recognize what is around them and carry out each task consistently.",
         "The aim is a shorter stop on the ground, with cleaning, loading and inspection running side by side. Machines also take over strenuous manual work, which leaves ground staff to supervise and to handle the exceptions."
       ],
@@ -4919,6 +4942,8 @@
         "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A camera at the e-gate captures the traveler's face, and recognition software compares it with the photo in an electronic passport or an enrolled database. Some gates also check fingerprints or irises. The barrier stays locked until the match succeeds, then opens automatically.",
         "E-gates process travelers without an officer checking each one, so border staff can concentrate on exceptions and security oversight."
       ],
@@ -5058,13 +5083,15 @@
       ]
     },
     "tech:construction-digital-twins-327e53a3-4a61-41c6-b637-9b1a4f444863": {
-      "level": 7,
+      "level": 8,
       "explainer": "construction-digital-twins",
       "explainer_text": {
         "headline": "A digital twin is a model of the building site that changes as the site does.",
         "caption": "Live data keeps the replica current, so when a delivery is late the team sees which later work moves and can replan."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A construction twin combines a three-dimensional model with live data from drones, site sensors, worker trackers, weather stations and schedule software. These feeds update the replica as work proceeds. Some twins also simulate structural loads, concrete curing and equipment movement, so a team can test a change before making it on site.",
         "Contractors, engineers, suppliers and safety managers use the twin as a shared view of the project. When a delivery slips or a concrete pour moves, it can work out which later tasks are affected, so the team can replan."
       ],
@@ -5118,6 +5145,16 @@
             "url": "https://dev.classmethod.jp/articles/aws-summit-online-2021-cus-37/",
             "title": "建設現場の遠隔管理をスマートに 〜建設現場のデジタルツインを実現〜 (CUS-37) #AWSSummit"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-06-08",
+          "event": "Komatsu released Smart Construction Dashboard, a commercial web application that combines design plans, drone surveys and machine data into an up-to-date 3D view of a construction site.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cesium.com/blog/2021/06/08/smart-construction-dashboard-now-available",
+            "title": "Smart Construction Dashboard Now Available"
+          }
         }
       ],
       "forecasts": [
@@ -5161,6 +5198,8 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
         "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
         "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
@@ -5257,6 +5296,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -5343,6 +5384,8 @@
         "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers.",
         "An eVTOL aircraft spreads electric power among multiple small motors, an arrangement called distributed electric propulsion. Each motor drives a rotor or propeller. Together these produce the thrust that lifts the aircraft straight up and lowers it again for a vertical landing.",
         "The design is meant to carry passengers through the air over short distances in and around cities. Unlike a conventional airplane, it can rise and set down vertically."
       ],
@@ -5479,6 +5522,8 @@
         "caption": "Operators can answer hostile drones in layers, with jamming or cyber means as soft-kill and lasers or interceptors as hard-kill."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Radar, radio receivers and optical, infrared and acoustic sensors find an aircraft and help tell it apart from birds. Command software combines their readings into one picture for the operator. The response can be jamming the drone's control link, catching it with a net, or destroying it with a laser or interceptor.",
         "These defenses are built in layers because no single method works against every drone. A drone steered through an optical fiber has no radio link, so radio detection and jamming do not work against it."
       ],
@@ -5513,6 +5558,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -5607,6 +5654,8 @@
         "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A microgrid links sources such as solar panels, wind turbines, batteries and backup generators within a defined area. Local controllers manage each asset, while a higher-level system coordinates them. When the main grid fails, the microgrid disconnects and runs as an island. Grid-forming inverters then hold voltage and frequency stable.",
         "The job is to keep places such as hospitals, water plants and emergency centers powered when a wider blackout hits. With renewables and storage, a microgrid can ride through long outages with less reliance on fuel deliveries than backup generators need."
       ],
@@ -5713,6 +5762,8 @@
         "caption": "This helps Japanese contractors face a shrinking workforce, though complex site conditions still limit wide adoption."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
         "Cameras and other sensors let a construction robot locate itself and the workpiece. Software turns the building plan, often a digital building model, into a sequence of movements. A robotic arm then places bricks or welds joints, while driverless vehicles and drones carry supplies to where they are needed.",
         "The robots take over heavy, repetitive or hazardous jobs that people otherwise do by hand, with consistent precision that reduces wasted material and rework. They work best on well-defined, repeated tasks in structured surroundings, and a changing, cluttered site is much harder to handle."
       ],
@@ -5799,6 +5850,7 @@
         "caption": "The drone can avoid obstacles on the way to an inspection or delivery, though battery life, payload and regulation still limit wider use."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
         "An autonomous drone reads cameras, lidar or radar and motion sensors to work out where it is and what lies around it. Onboard software turns those readings into flight decisions, changing the route when an obstacle appears. Some can do this where satellite positioning and radio links are unavailable.",
         "Delivering parcels and medical supplies, inspecting power lines and bridges and surveying crops are typical jobs, done without a pilot at the controls. Flight depends on stored energy, so each drone trades payload against range and time in the air."
       ],
@@ -5888,6 +5940,8 @@
     "tech:gnss-anti-spoofing-navigation-c2f976a2-84a6-4a6a-ac4c-2565a99a3aef": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Resilient receivers defend weak satellite signals against jamming, which blocks them with noise, and spoofing, which fakes them to give a wrong position or time. Antennas with multiple elements steer away from interference, while receivers check that signals are authentic. Crews and onboard systems can fall back on inertial sensors, radar and ground radio beacons.",
         "The goal is safe navigation when satellite signals alone cannot be trusted. Signal authentication does not stop jamming, and it protects only the signals that carry it."
       ]
@@ -5895,8 +5949,86 @@
     "tech:sustainable-aviation-fuel-c7258bd8-c8a7-4973-9122-a90b6d498155": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
+      ]
+    },
+    "tech:wearables-for-safety-ergonomics-315b9e2c-3940-4600-b7ff-ecdc63dfde8b": {
+      "level": 9,
+      "explainer": "wearables-for-safety-ergonomics",
+      "explainer_text": {
+        "headline": "A worn device checks the body and its surroundings against safety limits and flags a breach in real time.",
+        "caption": "Linked to a site management system, it alerts both wearer and supervisor, who can then step in, for instance by reassigning a fatigued worker."
+      },
+      "description": [
+        "It is fully proven, and early adopters use it: 17% of employers in safety-sensitive industries.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Biometric sensors in the wearable follow signs such as heart rate and core body temperature, while other sensors track movement. Proximity sensors communicate with heavy machinery or marked danger zones. The system compares these readings with set limits and warns the wearer, and supervisors too when linked to site management software.",
+        "The aim is to catch falls, fatigue, heat stress and nearby hazards early enough to step in, and to show which tasks or tools strain the body. A built-in tension limits the design: the data that protects workers can also be used to watch them."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1949",
+          "event": "E. A. Müller and J. J. Reeh published a paper in Arbeitsphysiologie on the uninterrupted recording of pulse rate during occupational work, the basis for monitoring a worker's physiological strain on the job.",
+          "confidence": "low",
+          "source": {
+            "url": "https://europepmc.org/article/MED/14771883",
+            "title": "[Uninterrupted registration of pulse frequency in professional work]"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1976-03",
+          "event": "A NIOSH report surveyed environmental sensors for a personal heat stress monitor and gave a preliminary design for a complete system still to be built and tested.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://stacks.cdc.gov/view/cdc/115958",
+            "title": "Survey of Environmental Parameter Sensors for a Personal Heat Stress Monitor"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1977-12",
+          "event": "R. Lutz and D. T. Coker reported a thermistor device that tracks deep body temperature rise from the ear canal and sounds a warning in the wearer's ear at a set level.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.osti.gov/etdeweb/biblio/5932476",
+            "title": "Heat stress - development of a personal warning device"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1992-09",
+          "event": "NIOSH evaluated a worn ear-canal heat stress monitor with an audible alarm on workers at a textile dyeing plant, a tank manufacturer, a bakery and steam tunnels, alongside WBGT monitoring.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://stacks.cdc.gov/view/cdc/205353",
+            "title": "Personal heat stress monitoring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2012",
+          "event": "OnGrade launched SiteZone, an RFID proximity warning system in which pedestrians wear a tag or transponder and vehicles carry a detector. Both get vibration, audio and visual alerts when one enters the other's detection zone. It was sold to UK construction, waste and demolition firms.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.hub-4.com/news/since-launch-of-its-sitezone-proximity-warning-system-in-2012-ongrade-rebrands-to-sitezone-safety",
+            "title": "Since launch of its SiteZone proximity warning system in 2012, OnGrade rebrands to 'SiteZone Safety'"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025",
+          "event": "Several suppliers sell worker safety wearables for construction, and a 2025 survey shows routine use: 45% of construction firms use lone-worker devices and industrial wearables, widely or partly. Vendors include Triax, Kenzen, SiteZone and Reactec (bought by Ideagen in 2025-08).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.verdantix.com/insights/blog/wearable-technology-innovation-is-unlocking-growth-opportunities-in-the-construction-sector",
+            "title": "Wearable Technology Innovation Is Unlocking Growth Opportunities In The Construction Sector"
+          }
+        }
       ]
     },
     "tech:connected-worker-ecosystems-56130a62-237c-4b2b-80f8-090c5fdcb68e": {
@@ -5907,6 +6039,8 @@
         "caption": "Wearables read the body and the surroundings so AR visors and managers can flag a potential hazard in time, while powered exoskeletons reduce physical strain."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Wearables in these systems read heart rate, body temperature, hydration and movement, while environmental monitors track air quality, noise and heat. Software looks for signs of fatigue, heat stress or strain. Visors overlay guidance and warnings on the worker's view, and powered exoskeletons take on part of a load.",
         "The aim is to warn of a hazard before an accident instead of reporting it afterward, and to reduce physical strain. Managers also see how work is deployed. The trade-off is privacy, because protective sensors also record each worker's body and movements."
       ],
@@ -5985,80 +6119,6 @@
         }
       ]
     },
-    "tech:wearables-for-safety-ergonomics-315b9e2c-3940-4600-b7ff-ecdc63dfde8b": {
-      "level": 9,
-      "explainer": "wearables-for-safety-ergonomics",
-      "explainer_text": {
-        "headline": "A worn device checks the body and its surroundings against safety limits and flags a breach in real time.",
-        "caption": "Linked to a site management system, it alerts both wearer and supervisor, who can then step in, for instance by reassigning a fatigued worker."
-      },
-      "description": [
-        "Biometric sensors in the wearable follow signs such as heart rate and core body temperature, while other sensors track movement. Proximity sensors communicate with heavy machinery or marked danger zones. The system compares these readings with set limits and warns the wearer, and supervisors too when linked to site management software.",
-        "The aim is to catch falls, fatigue, heat stress and nearby hazards early enough to step in, and to show which tasks or tools strain the body. A built-in tension limits the design: the data that protects workers can also be used to watch them."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1949",
-          "event": "E. A. Müller and J. J. Reeh published a paper in Arbeitsphysiologie on the uninterrupted recording of pulse rate during occupational work, the basis for monitoring a worker's physiological strain on the job.",
-          "confidence": "low",
-          "source": {
-            "url": "https://europepmc.org/article/MED/14771883",
-            "title": "[Uninterrupted registration of pulse frequency in professional work]"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1976-03",
-          "event": "A NIOSH report surveyed environmental sensors for a personal heat stress monitor and gave a preliminary design for a complete system still to be built and tested.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://stacks.cdc.gov/view/cdc/115958",
-            "title": "Survey of Environmental Parameter Sensors for a Personal Heat Stress Monitor"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1977-12",
-          "event": "R. Lutz and D. T. Coker reported a thermistor device that tracks deep body temperature rise from the ear canal and sounds a warning in the wearer's ear at a set level.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.osti.gov/etdeweb/biblio/5932476",
-            "title": "Heat stress - development of a personal warning device"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1992-09",
-          "event": "NIOSH evaluated a worn ear-canal heat stress monitor with an audible alarm on workers at a textile dyeing plant, a tank manufacturer, a bakery and steam tunnels, alongside WBGT monitoring.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://stacks.cdc.gov/view/cdc/205353",
-            "title": "Personal heat stress monitoring"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2012",
-          "event": "OnGrade launched SiteZone, an RFID proximity warning system in which pedestrians wear a tag or transponder and vehicles carry a detector. Both get vibration, audio and visual alerts when one enters the other's detection zone. It was sold to UK construction, waste and demolition firms.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.hub-4.com/news/since-launch-of-its-sitezone-proximity-warning-system-in-2012-ongrade-rebrands-to-sitezone-safety",
-            "title": "Since launch of its SiteZone proximity warning system in 2012, OnGrade rebrands to 'SiteZone Safety'"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025",
-          "event": "Several suppliers sell worker safety wearables for construction, and a 2025 survey shows routine use: 45% of construction firms use lone-worker devices and industrial wearables, widely or partly. Vendors include Triax, Kenzen, SiteZone and Reactec (bought by Ideagen in 2025-08).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.verdantix.com/insights/blog/wearable-technology-innovation-is-unlocking-growth-opportunities-in-the-construction-sector",
-            "title": "Wearable Technology Innovation Is Unlocking Growth Opportunities In The Construction Sector"
-          }
-        }
-      ]
-    },
     "tech:urban-air-mobility-uam-platforms-bdb61656-6b2b-460c-bbf3-3f149c12d1d2": {
       "level": 8,
       "explainer": "urban-air-mobility-uam",
@@ -6067,6 +6127,8 @@
         "caption": "These aircraft promise city flights with zero direct emissions and less noise than traditional helicopters, but regulatory approval remains a critical bottleneck."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "The aircraft, known as eVTOLs, spread electric drive across several rotors that lift them straight up. Multicopter designs rely on multiple rotors, while powered-lift designs take off vertically and then change over to flight supported by wings. Flight control, systems that sense and avoid obstacles, and links to air traffic management support their operation.",
         "Intended jobs include air taxi trips, emergency medical transport and cargo delivery. Compared with helicopters, these aircraft are designed to make less noise and produce no direct emissions in flight."
       ],
@@ -6223,6 +6285,8 @@
         "caption": "These aircraft promise city flights with zero direct emissions and less noise than traditional helicopters, but regulatory approval remains a critical bottleneck."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "The aircraft, known as eVTOLs, spread electric drive across several rotors that lift them straight up. Multicopter designs rely on multiple rotors, while powered-lift designs take off vertically and then change over to flight supported by wings. Flight control, systems that sense and avoid obstacles, and links to air traffic management support their operation.",
         "Intended jobs include air taxi trips, emergency medical transport and cargo delivery. Compared with helicopters, these aircraft are designed to make less noise and produce no direct emissions in flight."
       ],
@@ -6370,6 +6434,38 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
         }
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Frankfurt, Paris CDG and Atlanta carry more people per flight than in 2011, on fewer flights.",
+    "line": "People per flight",
+    "since": 2011,
+    "share": false,
+    "maps": {
+      "netherlands-schiphol": {
+        "from": 118.264,
+        "to": 144.068
+      },
+      "germany-frankfurt": {
+        "from": 115.855,
+        "to": 137.288
+      },
+      "france-paris-cdg": {
+        "from": 120.275,
+        "to": 152.378
+      },
+      "singapore-changi": {
+        "from": 154.121,
+        "to": 187.132
+      },
+      "uae-dubai-airports": {
+        "from": 156.29,
+        "to": 209.323
+      },
+      "us-atlanta-atl": {
+        "from": 100,
+        "to": 132.006
+      }
     }
   }
 }
