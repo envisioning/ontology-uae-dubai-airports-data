@@ -629,8 +629,143 @@
     "links": [
       {
         "to": "dxb",
-        "kind": "delivered_at",
+        "kind": "uses",
         "from": "off-transfer"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-transfer"
+      },
+      {
+        "to": "riyadh-hub",
+        "kind": "competes_with",
+        "from": "off-transfer"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-direct"
+      },
+      {
+        "to": "dubai-airports",
+        "kind": "offered_by",
+        "from": "off-airlines"
+      },
+      {
+        "to": "cus-home-carriers",
+        "kind": "serves",
+        "from": "off-airlines"
+      },
+      {
+        "to": "cus-airlines",
+        "kind": "serves",
+        "from": "off-airlines"
+      },
+      {
+        "to": "runways",
+        "kind": "uses",
+        "from": "off-airlines"
+      },
+      {
+        "to": "cus-cargo",
+        "kind": "serves",
+        "from": "off-cargo"
+      },
+      {
+        "to": "dwc",
+        "kind": "uses",
+        "from": "off-cargo"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-property"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-rail"
+      },
+      {
+        "to": "gdrfa-rta",
+        "kind": "delivers_with",
+        "from": "ch-rail"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-road"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-digital"
+      },
+      {
+        "to": "gdrfa-rta",
+        "kind": "delivers_with",
+        "from": "ch-digital"
+      },
+      {
+        "to": "gdrfa-rta",
+        "kind": "delivers_with",
+        "from": "ch-airtaxi"
+      },
+      {
+        "to": "dxb",
+        "kind": "uses",
+        "from": "ch-airtaxi"
+      },
+      {
+        "to": "baggage",
+        "kind": "uses",
+        "from": "dwc"
+      },
+      {
+        "to": "gdrfa-rta",
+        "kind": "delivers_with",
+        "from": "cap-security"
+      },
+      {
+        "to": "power",
+        "kind": "uses",
+        "from": "cap-clean"
+      },
+      {
+        "to": "ctx-airspace",
+        "kind": "constrained_by",
+        "from": "cap-resilience"
+      },
+      {
+        "to": "master-plan",
+        "kind": "uses",
+        "from": "pro-transition"
+      },
+      {
+        "to": "cus-home-carriers",
+        "kind": "affects",
+        "from": "pro-transition"
+      },
+      {
+        "to": "daep",
+        "kind": "delivers_with",
+        "from": "master-plan"
+      },
+      {
+        "to": "daep",
+        "kind": "delivers_with",
+        "from": "terminal"
+      },
+      {
+        "to": "cap-clean",
+        "kind": "affects",
+        "from": "ctx-saf"
+      },
+      {
+        "to": "off-transfer",
+        "kind": "affects",
+        "from": "ctx-airspace"
       }
     ]
   },
@@ -3339,7 +3474,7 @@
       "added_at": "2026-12-25T18:35:00Z"
     }
   ],
-  "built_at": "2026-12-30T23:07:10.991Z",
+  "built_at": "2027-01-01T13:20:39.161Z",
   "implications": [
     {
       "id": "imp-20261216-cathay-pacific-extends-dubai-and-riyadh-flight-s",
@@ -3825,7 +3960,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:uae-dubai-airports",
-    "checked_at": "2026-12-30T23:07:10.934Z",
+    "checked_at": "2027-01-01T13:20:39.107Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4229,12 +4364,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -5769,23 +5904,13 @@
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1989-06",
-          "event": "VTT (Finland) published a design and economic feasibility study of two robotic masonry systems (a SCARA-based modular system and a six-axis arm) for building partition walls.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_6th_isarc/outlines_of_two_masnory_robot_sytems.html",
-            "title": "Outlines of two masonry robot systems (6th ISARC, San Francisco)"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "1995",
-          "event": "Stuttgart researchers presented a mobile bricklaying robot with vacuum gripper and a mortar-application unit, with the thin-bed mortar method verified by experiments.",
+          "reached_on": "1982",
+          "event": "Shimizu Construction made its first building construction trial of a robot, SSR-1 (Shimizu Site Robot 1), which was used to spray fireproof covering.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_12th_isarc/technological_aspects_in_the_development_of_a_mobile_bricklaying_robot.html",
-            "title": "Technological aspects in the development of a mobile bricklaying robot (12th ISARC, Warsaw)"
+            "url": "https://www.iaarc.org/publications/fulltext/Construction_%20%20Robots_%20%20for_%20%20Site_%20%20Automation.PDF",
+            "title": "Construction Robots for Site Automation (Ueno, Maeda, Yoshida, Suzuki)"
           }
         },
         {
@@ -5850,7 +5975,8 @@
         "caption": "The drone can avoid obstacles on the way to an inspection or delivery, though battery life, payload and regulation still limit wider use."
       },
       "description": [
-        "It works in real use, but commercial use is at an early stage.",
+        "It works in real use.",
+        "No record yet: Adoption.",
         "An autonomous drone reads cameras, lidar or radar and motion sensors to work out where it is and what lies around it. Onboard software turns those readings into flight decisions, changing the route when an obstacle appears. Some can do this where satellite positioning and radio links are unavailable.",
         "Delivering parcels and medical supplies, inspecting power lines and bridges and surveying crops are typical jobs, done without a pilot at the controls. Flight depends on stored energy, so each drone trades payload against range and time in the air."
       ],
@@ -5877,12 +6003,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1991-09",
-          "event": "Carnegie Mellon's autonomous helicopter project began its attitude-control experiments on a model helicopter mounted on a swiveling arm. The attitude-control testbed measured ground-truth angles.",
-          "confidence": "low",
+          "reached_on": "1994-03",
+          "event": "Carnegie Mellon researchers Amidi, Mesaki and Kanade reported a control system able to hover a model helicopter on an indoor six-degree-of-freedom test stand, and results of estimating the helicopter's state with computer vision during actual flight.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.cs.cmu.edu/afs/cs/project/chopper/www/history.html",
-            "title": "Project History (CMU autonomous helicopter)"
+            "url": "https://archive.org/stream/nasa_techdoc_19950005097/19950005097_djvu.txt",
+            "title": "Research on an autonomous vision-guided helicopter (AIAA-94-1240-CP)"
           }
         },
         {
@@ -5944,6 +6070,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Resilient receivers defend weak satellite signals against jamming, which blocks them with noise, and spoofing, which fakes them to give a wrong position or time. Antennas with multiple elements steer away from interference, while receivers check that signals are authentic. Crews and onboard systems can fall back on inertial sensors, radar and ground radio beacons.",
         "The goal is safe navigation when satellite signals alone cannot be trusted. Signal authentication does not stop jamming, and it protects only the signals that carry it."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "1984",
+          "event": "Plessey built the PA 9800, a GPS anti-jam unit, at Roke Manor.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gpsworld.com/anti-jam-technology-demystifying-the-crpa/",
+            "title": "Anti-jam technology: Demystifying the CRPA"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1985",
+          "event": "The Plessey PA 9800 GPS anti-jam unit was tested at the US Army's Yuma Proving Ground in Arizona.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.gpsworld.com/anti-jam-technology-demystifying-the-crpa/",
+            "title": "Anti-jam technology: Demystifying the CRPA"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2013",
+          "event": "The UK General Lighthouse Authorities and the ACCSEAS project showed a prototype resilient navigation system aboard THV Galatea that switched to eLoran when GPS was jammed.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.rivieramm.com/news-content-hub/automatic-back-up-for-gps-demonstrated-in-jamming-trial-40843",
+            "title": "Automatic back-up for GPS demonstrated in jamming trial"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2019-01-07",
+          "event": "Regulus Cyber announced that its spoofing protection was available in the Pyramid GNSS receiver, aimed at markets including aviation and maritime.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/regulus-cyber-solves-the-cross-industry-threat-of-gnss-gps-spoofing-attacks-by-miniaturizing-its-anti-spoofing-technology-and-introducing-it-to-the-mass-market-300773063.html",
+            "title": "Regulus Cyber Solves the Cross-Industry Threat of GNSS (GPS) Spoofing Attacks"
+          }
+        }
       ]
     },
     "tech:sustainable-aviation-fuel-c7258bd8-c8a7-4973-9122-a90b6d498155": {
@@ -5953,80 +6121,76 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
-      ]
-    },
-    "tech:wearables-for-safety-ergonomics-315b9e2c-3940-4600-b7ff-ecdc63dfde8b": {
-      "level": 9,
-      "explainer": "wearables-for-safety-ergonomics",
-      "explainer_text": {
-        "headline": "A worn device checks the body and its surroundings against safety limits and flags a breach in real time.",
-        "caption": "Linked to a site management system, it alerts both wearer and supervisor, who can then step in, for instance by reassigning a fatigued worker."
-      },
-      "description": [
-        "It is fully proven, and early adopters use it: 17% of employers in safety-sensitive industries.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "Biometric sensors in the wearable follow signs such as heart rate and core body temperature, while other sensors track movement. Proximity sensors communicate with heavy machinery or marked danger zones. The system compares these readings with set limits and warns the wearer, and supervisors too when linked to site management software.",
-        "The aim is to catch falls, fatigue, heat stress and nearby hazards early enough to step in, and to show which tasks or tools strain the body. A built-in tension limits the design: the data that protects workers can also be used to watch them."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1949",
-          "event": "E. A. Müller and J. J. Reeh published a paper in Arbeitsphysiologie on the uninterrupted recording of pulse rate during occupational work, the basis for monitoring a worker's physiological strain on the job.",
-          "confidence": "low",
-          "source": {
-            "url": "https://europepmc.org/article/MED/14771883",
-            "title": "[Uninterrupted registration of pulse frequency in professional work]"
-          }
-        },
-        {
           "level": 2,
-          "reached_on": "1976-03",
-          "event": "A NIOSH report surveyed environmental sensors for a personal heat stress monitor and gave a preliminary design for a complete system still to be built and tested.",
+          "reached_on": "1980",
+          "event": "Brazilian chemical engineer Expedito Parente patented his biodiesel and biokerosene inventions, applying plant-derived fuel to aviation.",
           "confidence": "medium",
           "source": {
-            "url": "https://stacks.cdc.gov/view/cdc/115958",
-            "title": "Survey of Environmental Parameter Sensors for a Personal Heat Stress Monitor"
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
           }
         },
         {
-          "level": 4,
-          "reached_on": "1977-12",
-          "event": "R. Lutz and D. T. Coker reported a thermistor device that tracks deep body temperature rise from the ear canal and sounds a warning in the wearer's ear at a set level.",
-          "confidence": "low",
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Biokerosene from Expedito Parente's work was tested on a flight of about 1,000 kilometres in a Brazilian-made aircraft.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.osti.gov/etdeweb/biblio/5932476",
-            "title": "Heat stress - development of a personal warning device"
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-12-08",
+          "event": "Ahead of Continental's trial flight, Flightglobal reported that laboratory and ground-based jet engine performance tests of the biofuel had been carried out.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/continental-fixes-date-for-biofuel-737-trial-flight/84282.article",
+            "title": "Continental fixes date for biofuel 737 trial flight"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2008-12-30",
+          "event": "Air New Zealand flew a Boeing 747-400 for two hours with one engine running on a 50-50 blend of jatropha-based fuel and standard jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/air-new-zealand-touts-positive-results-in-biofuel-testing/86677.article",
+            "title": null
           }
         },
         {
           "level": 7,
-          "reached_on": "1992-09",
-          "event": "NIOSH evaluated a worn ear-canal heat stress monitor with an audible alarm on workers at a textile dyeing plant, a tank manufacturer, a bakery and steam tunnels, alongside WBGT monitoring.",
-          "confidence": "medium",
+          "reached_on": "2011-06-29",
+          "event": "KLM carried 171 paying-route passengers from Amsterdam to Paris on a Boeing 737-800 fuelled partly with biokerosene.",
+          "confidence": "high",
           "source": {
-            "url": "https://stacks.cdc.gov/view/cdc/205353",
-            "title": "Personal heat stress monitoring"
+            "url": "https://flightglobal.com/klm-operates-first-scheduled-biofuel-flight-from-amsterdam/100972.article",
+            "title": null
           }
         },
         {
           "level": 8,
-          "reached_on": "2012",
-          "event": "OnGrade launched SiteZone, an RFID proximity warning system in which pedestrians wear a tag or transponder and vehicles carry a detector. Both get vibration, audio and visual alerts when one enters the other's detection zone. It was sold to UK construction, waste and demolition firms.",
-          "confidence": "low",
+          "reached_on": "2011-07-01",
+          "event": "ASTM approved a revision of its D7566 jet fuel standard that allows up to 50% fuel made from hydroprocessed plant oils and animal fats (HEFA) in commercial jet fuel.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.hub-4.com/news/since-launch-of-its-sitezone-proximity-warning-system-in-2012-ongrade-rebrands-to-sitezone-safety",
-            "title": "Since launch of its SiteZone proximity warning system in 2012, OnGrade rebrands to 'SiteZone Safety'"
+            "url": "https://eponline.com/articles/2011/07/05/aviation-fuels-can-now-include-bioderived-constituents.aspx",
+            "title": "Aviation Fuels Can Now Include Bioderived Constituents"
           }
         },
         {
           "level": 9,
-          "reached_on": "2025",
-          "event": "Several suppliers sell worker safety wearables for construction, and a 2025 survey shows routine use: 45% of construction firms use lone-worker devices and industrial wearables, widely or partly. Vendors include Triax, Kenzen, SiteZone and Reactec (bought by Ideagen in 2025-08).",
-          "confidence": "medium",
+          "reached_on": "2025-10-22",
+          "event": "EASA's first ReFuelEU report showed that 25 fuel suppliers provided sustainable aviation fuel to 33 EU airports in 2024.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.verdantix.com/insights/blog/wearable-technology-innovation-is-unlocking-growth-opportunities-in-the-construction-sector",
-            "title": "Wearable Technology Innovation Is Unlocking Growth Opportunities In The Construction Sector"
+            "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-report-sustainable-aviation-fuel-scale-progress",
+            "title": null
           }
         }
       ]
@@ -6119,6 +6283,82 @@
         }
       ]
     },
+    "tech:wearables-for-safety-ergonomics-315b9e2c-3940-4600-b7ff-ecdc63dfde8b": {
+      "level": 9,
+      "explainer": "wearables-for-safety-ergonomics",
+      "explainer_text": {
+        "headline": "A worn device checks the body and its surroundings against safety limits and flags a breach in real time.",
+        "caption": "Linked to a site management system, it alerts both wearer and supervisor, who can then step in, for instance by reassigning a fatigued worker."
+      },
+      "description": [
+        "It is fully proven, and early adopters use it: 17% of employers in safety-sensitive industries.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Biometric sensors in the wearable follow signs such as heart rate and core body temperature, while other sensors track movement. Proximity sensors communicate with heavy machinery or marked danger zones. The system compares these readings with set limits and warns the wearer, and supervisors too when linked to site management software.",
+        "The aim is to catch falls, fatigue, heat stress and nearby hazards early enough to step in, and to show which tasks or tools strain the body. A built-in tension limits the design: the data that protects workers can also be used to watch them."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1949",
+          "event": "E. A. Müller and J. J. Reeh published a paper in Arbeitsphysiologie on the uninterrupted recording of pulse rate during occupational work, the basis for monitoring a worker's physiological strain on the job.",
+          "confidence": "low",
+          "source": {
+            "url": "https://europepmc.org/article/MED/14771883",
+            "title": "[Uninterrupted registration of pulse frequency in professional work]"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1976-03",
+          "event": "A NIOSH report surveyed environmental sensors for a personal heat stress monitor and gave a preliminary design for a complete system still to be built and tested.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://stacks.cdc.gov/view/cdc/115958",
+            "title": "Survey of Environmental Parameter Sensors for a Personal Heat Stress Monitor"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1977-12",
+          "event": "R. Lutz and D. T. Coker reported a thermistor device that tracks deep body temperature rise from the ear canal and sounds a warning in the wearer's ear at a set level.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.osti.gov/etdeweb/biblio/5932476",
+            "title": "Heat stress - development of a personal warning device"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1992-09",
+          "event": "NIOSH evaluated a worn ear-canal heat stress monitor with an audible alarm on workers at a textile dyeing plant, a tank manufacturer, a bakery and steam tunnels, alongside WBGT monitoring.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://stacks.cdc.gov/view/cdc/205353",
+            "title": "Personal heat stress monitoring"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2012",
+          "event": "OnGrade launched SiteZone, an RFID proximity warning system in which pedestrians wear a tag or transponder and vehicles carry a detector. Both get vibration, audio and visual alerts when one enters the other's detection zone. It was sold to UK construction, waste and demolition firms.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.hub-4.com/news/since-launch-of-its-sitezone-proximity-warning-system-in-2012-ongrade-rebrands-to-sitezone-safety",
+            "title": "Since launch of its SiteZone proximity warning system in 2012, OnGrade rebrands to 'SiteZone Safety'"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025",
+          "event": "Several suppliers sell worker safety wearables for construction, and a 2025 survey shows routine use: 45% of construction firms use lone-worker devices and industrial wearables, widely or partly. Vendors include Triax, Kenzen, SiteZone and Reactec (bought by Ideagen in 2025-08).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.verdantix.com/insights/blog/wearable-technology-innovation-is-unlocking-growth-opportunities-in-the-construction-sector",
+            "title": "Wearable Technology Innovation Is Unlocking Growth Opportunities In The Construction Sector"
+          }
+        }
+      ]
+    },
     "tech:urban-air-mobility-uam-platforms-bdb61656-6b2b-460c-bbf3-3f149c12d1d2": {
       "level": 8,
       "explainer": "urban-air-mobility-uam",
@@ -6127,8 +6367,8 @@
         "caption": "These aircraft promise city flights with zero direct emissions and less noise than traditional helicopters, but regulatory approval remains a critical bottleneck."
       },
       "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Cost, Fiction, Dependencies.",
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The aircraft, known as eVTOLs, spread electric drive across several rotors that lift them straight up. Multicopter designs rely on multiple rotors, while powered-lift designs take off vertically and then change over to flight supported by wings. Flight control, systems that sense and avoid obstacles, and links to air traffic management support their operation.",
         "Intended jobs include air taxi trips, emergency medical transport and cargo delivery. Compared with helicopters, these aircraft are designed to make less noise and produce no direct emissions in flight."
       ],
@@ -6285,8 +6525,8 @@
         "caption": "These aircraft promise city flights with zero direct emissions and less noise than traditional helicopters, but regulatory approval remains a critical bottleneck."
       },
       "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Cost, Fiction, Dependencies.",
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The aircraft, known as eVTOLs, spread electric drive across several rotors that lift them straight up. Multicopter designs rely on multiple rotors, while powered-lift designs take off vertically and then change over to flight supported by wings. Flight control, systems that sense and avoid obstacles, and links to air traffic management support their operation.",
         "Intended jobs include air taxi trips, emergency medical transport and cargo delivery. Compared with helicopters, these aircraft are designed to make less noise and produce no direct emissions in flight."
       ],
